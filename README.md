@@ -255,14 +255,15 @@ GITHUB_TOKEN=<your-token> npm run release -- --dry-run
 ## Dependencies
 
 ### Peer Dependencies
-- `react` >= 18
-- `react-dom` >= 18
-- `sanity` >= 3
-- `@sanity/ui` >= 1
+- `react` ^19.2.2
+- `react-dom` ^19.2.2
+- `sanity` ^6.27.0 || ^7.0.0 (Sanity Studio v6.27 or later, including v7)
 - `@dnd-kit/core` >= 6
 - `@dnd-kit/sortable` >= 7
 - `@dnd-kit/utilities` >= 3
 - `uuid` >= 9
+
+`@sanity/ui` is a regular dependency and installs with the plugin.
 
 ### Required Sanity Plugin
 - `sanity-plugin-cloudinary` — Official Cloudinary integration for Sanity
