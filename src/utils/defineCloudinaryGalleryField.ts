@@ -1,6 +1,6 @@
 import type {ComponentType} from 'react'
 import {defineField} from 'sanity'
-import type {ArrayOfObjectsInputProps} from 'sanity'
+import type {ArrayOfObjectsInputProps, FieldDefinition} from 'sanity'
 import CloudinaryGalleryInput from '../CloudinaryGalleryInput'
 import type {CloudinaryOptions} from '../types'
 
@@ -39,7 +39,7 @@ export interface DefineCloudinaryGalleryFieldConfig {
  * })
  * ```
  */
-export function defineCloudinaryGalleryField(config: DefineCloudinaryGalleryFieldConfig) {
+export function defineCloudinaryGalleryField(config: DefineCloudinaryGalleryFieldConfig): FieldDefinition<'array'> {
   const {options, ...rest} = config
   return defineField({
     ...rest,

@@ -170,7 +170,7 @@ const SortableItem = React.memo(function SortableItem({
             )}
           </Box>
           <Box flex={1}>
-            <Stack space={2}>
+            <Stack gap={2}>
               {fields.map((field) => {
                 if (field.type === 'boolean') {
                   return (
@@ -183,7 +183,7 @@ const SortableItem = React.memo(function SortableItem({
                         disabled={readOnly}
                         id={`${item._key}-${field.name}`}
                       />
-                      <Label htmlFor={`${item._key}-${field.name}`} size={1}>
+                      <Label as="label" htmlFor={`${item._key}-${field.name}`} size={1}>
                         {field.title}
                       </Label>
                     </Flex>
@@ -191,7 +191,7 @@ const SortableItem = React.memo(function SortableItem({
                 }
                 if (field.type === 'text') {
                   return (
-                    <Stack key={field.name} space={1}>
+                    <Stack key={field.name} gap={1}>
                       <Label size={0} muted>{field.title}</Label>
                       <TextArea
                         value={String(localFields[field.name] ?? '')}
@@ -209,7 +209,7 @@ const SortableItem = React.memo(function SortableItem({
                 }
                 if (field.type === 'number') {
                   return (
-                    <Stack key={field.name} space={1}>
+                    <Stack key={field.name} gap={1}>
                       <Label size={0} muted>{field.title}</Label>
                       <TextInput
                         type="number"
@@ -237,7 +237,7 @@ const SortableItem = React.memo(function SortableItem({
                 }
                 // string and url
                 return (
-                  <Stack key={field.name} space={1}>
+                  <Stack key={field.name} gap={1}>
                     <Label size={0} muted>{field.title}</Label>
                     <TextInput
                       value={String(localFields[field.name] ?? '')}
@@ -363,7 +363,7 @@ export default function CloudinaryGalleryInput(props: ArrayOfObjectsInputProps<G
   if (!hasRequiredConfig) {
     return (
       <Card padding={3} tone="caution">
-        <Stack space={3}>
+        <Stack gap={3}>
           <Text size={2} weight="semibold">
             Cloudinary configuration required
           </Text>
@@ -377,7 +377,7 @@ export default function CloudinaryGalleryInput(props: ArrayOfObjectsInputProps<G
   }
 
   return (
-    <Stack space={4}>
+    <Stack gap={4}>
       <div ref={scrollContainerRef} style={{marginBottom: '1rem'}}>
         {(!value || value.length === 0) && <Text muted>No images yet.</Text>}
         <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>

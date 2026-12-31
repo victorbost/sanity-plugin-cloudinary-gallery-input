@@ -31,7 +31,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "sideEffects": false,
   "scripts": {
@@ -40,14 +40,16 @@
     "prepublishOnly": "npm run build",
     "release": "release-it"
   },
+  "dependencies": {
+    "@sanity/ui": "^4.4.16"
+  },
   "peerDependencies": {
     "@dnd-kit/core": ">=6",
     "@dnd-kit/sortable": ">=7",
     "@dnd-kit/utilities": ">=3",
-    "@sanity/ui": ">=1",
-    "react": ">=18",
-    "react-dom": ">=18",
-    "sanity": ">=3",
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
     "uuid": ">=9"
   },
   "devDependencies": {
